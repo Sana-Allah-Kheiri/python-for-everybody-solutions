@@ -56,7 +56,7 @@ python-for-everybody-solutions/
 │   ├── 02_conditionals/
 │   ├── 03_loops_and_iterations/
 │   ├── 04_functions/
-│   └── assignments/                       # Course exercises
+│   └── 05_loops/                       # Course exercises
 ├── 02-python-data-structures/
 │   ├── strings/
 │   ├── lists/
