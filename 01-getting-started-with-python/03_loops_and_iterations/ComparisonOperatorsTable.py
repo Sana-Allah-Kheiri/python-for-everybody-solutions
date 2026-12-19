@@ -1,0 +1,16 @@
+﻿print ("------- |-------------------");
+print (" PYTHON |       MEANING     ");
+print ("------- |-------------------");
+print ("   <    |      Less than    ");
+print ("------- |-------------------");
+print ("   <=   | Less than OR equal to ");
+print ("------- |-----------------------");
+print ("   ==   |      Equal to         ");
+print ("------- |--------------------------");
+print ("   >=   | Greater than OR Equal to ");
+print ("------- |--------------------------");
+print ("   >    |     Greater than         ");
+print ("------- |--------------------------");
+print ("  !=    |       NOT Equal          ");
+print ("------- |--------------------------");
+print ("Remember that = is for right-to-left assignment");
