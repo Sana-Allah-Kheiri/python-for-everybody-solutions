@@ -68,7 +68,6 @@ python-for-everybody-solutions/
 └── exercises/                             # Extra practice & mini-scripts
     ├── payroll_calculator.py
     ├── grade_calculator.py
-    └── ...
 ```
 
 ---
