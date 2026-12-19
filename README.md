@@ -52,7 +52,6 @@ python-for-everybody-solutions/
 ├── README.md                              # ← You are here
 ├── LICENSE
 ├── 01-getting-started-with-python/
-│   ├── 01_variables_and_expressions/
 │   ├── 02_conditionals/
 │   ├── 03_loops_and_iterations/
 │   ├── 04_functions/
